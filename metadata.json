@@ -1,0 +1,6 @@
+{
+  "name": "Wire & Powder Inventory Dashboard",
+  "description": "Live stock monitoring dashboard synced with Google Sheets for wire, powder, warehouse, and sample inventory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
